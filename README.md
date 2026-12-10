@@ -43,7 +43,7 @@ python main.py
 
 ## License
 
-[MIT License](https://github.com/gongzihanyoyo/LynkAuth/blob/main/LICENSE)
+[MIT License](https://github.com/gongzihanyoyo/LynkDoc/blob/main/LICENSE)
 
 ## Contact Us
 
