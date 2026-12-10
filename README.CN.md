@@ -17,10 +17,12 @@ by [**Jitaimei Studio**](https://www.jitaimei.top)
 
 ## 特点
 
-- [x] 单命令一键构建，速度超快
-- [x] 无外部CDN依赖，可离线使用
-- [x] 无需 Node.js，小白友好
-- [x] VitePress 的 Markdown 语法兼容，学习成本低
+- [x] 单命令一键构建，速度超快。
+- [x] 无外部CDN依赖，可离线使用。
+- [x] 无需 Node.js，小白友好。
+- [x] VitePress 的 Markdown 语法兼容，学习成本低。
+- [x] 支持多语言和搜索。
+- [x] 前端js使用ES5语法，老旧设备友好。
 
 ## 快速开始
 
