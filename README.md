@@ -21,6 +21,8 @@ by [**Jitaimei Studio**](https://www.jitaimei.top)
 - [x] No external CDN dependencies, works offline.
 - [x] No Node.js required, beginner-friendly.
 - [x] VitePress-compatible Markdown syntax, low learning curve.
+- [x] i18n, search are available.
+- [x] The front-end JS uses ES5 syntax, compatible with older devices.
 
 ## Quick Start
 
