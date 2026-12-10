@@ -1,0 +1,116 @@
+{
+  "title": "LynkDoc",
+  "titleTemplate": ":title | LynkDoc",
+  "description": "A lightweight static documentation site builder that turns Markdown into a VitePress-style site with a single command.",
+  "lang": "en-US",
+
+  "srcDir": "docs",
+  "outDir": "dist",
+  "srcExclude": ["README.md"],
+
+  "appearance": "auto",
+  "navSuffixHtml": true,
+  "copyMarkdown": true,
+  "minify": true,
+
+  "head": {
+    "favicon": "/logo.png",
+    "custom": [
+      "<meta name=\"keywords\" content=\"documentation, static site generator, markdown, python, vitepress\">",
+      "<meta name=\"author\" content=\"Jitaimei Studio\">"
+    ]
+  },
+
+  "theme": {
+    "brand": "#3451b2",
+    "brandDark": "#a8b1ff",
+    "logo": "/logo.png",
+    "logoDark": "",
+    "logoText": "LynkDoc",
+    "fontFamily": "",
+    "codeLineNumbers": false
+  },
+
+  "nav": [
+    { "text": "Guide", "link": "/guide/intro", "activeMatch": "^/guide/" },
+    { "text": "Reference", "link": "/reference/config", "activeMatch": "^/reference/" },
+    { "text": "Links", "items": [
+      { "text": "GitHub", "link": "https://github.com/gongzihanyoyo/LynkDoc" },
+      { "text": "VitePress", "link": "https://vitepress.dev" }
+    ] }
+  ],
+
+  "sidebar": "auto",
+  "aside": true,
+  "outline": { "level": [2, 3], "label": "" },
+
+  "docFooter": { "prev": true, "next": true },
+  "editLink": { "enabled": true, "text": "", "pattern": "" },
+  "lastUpdated": false,
+
+  "footer": {
+    "show": true,
+    "message": "Released under the MIT License",
+    "copyright": "Copyright © 2026 Jitaimei Studio"
+  },
+
+  "search": { "enabled": true, "placeholder": "" },
+
+  "github": {
+    "enabled": true,
+    "repo": "gongzihanyoyo/LynkDoc",
+    "branch": "main",
+    "navButton": true
+  },
+
+  "i18n": {
+    "enabled": true,
+    "defaultLocale": "en",
+    "locales": {
+      "en": {
+        "label": "English",
+        "lang": "en-US",
+        "title": "LynkDoc",
+        "nav": [
+          { "text": "Guide", "link": "/guide/intro", "activeMatch": "^/guide/" },
+          { "text": "Reference", "link": "/reference/config", "activeMatch": "^/reference/" },
+          { "text": "Links", "items": [
+            { "text": "GitHub", "link": "https://github.com/gongzihanyoyo/LynkDoc" },
+            { "text": "VitePress", "link": "https://vitepress.dev" }
+          ] }
+        ],
+        "footer": {
+          "show": true,
+          "message": "Released under the MIT License",
+          "copyright": "Copyright © 2026 Jitaimei Studio"
+        }
+      },
+      "zh-cn": {
+        "label": "简体中文",
+        "lang": "zh-CN",
+        "title": "LynkDoc",
+        "nav": [
+          { "text": "指南", "link": "/guide/intro", "activeMatch": "^/guide/" },
+          { "text": "参考", "link": "/reference/config", "activeMatch": "^/reference/" },
+          { "text": "链接", "items": [
+            { "text": "GitHub", "link": "https://github.com/gongzihanyoyo/LynkDoc" },
+            { "text": "VitePress", "link": "https://vitepress.dev" }
+          ] }
+        ],
+        "footer": {
+          "show": true,
+          "message": "基于 MIT 许可证开源",
+          "copyright": "Copyright © 2026 Jitaimei Studio"
+        }
+      }
+    }
+  },
+
+  "markdown": {
+    "emoji": true,
+    "externalLinksNewTab": true,
+    "lineNumbers": false
+  },
+
+  "ui": {}
+}
