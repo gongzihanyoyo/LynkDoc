@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100" height="100" alt="1796834364253" src="https://github.com/user-attachments/assets/c52c486e-1b23-46de-8ce4-bdcf6186f2b7" />
+<img width="100" height="100" alt="logo" src="https://github.com/user-attachments/assets/c52c486e-1b23-46de-8ce4-bdcf6186f2b7" />
 
 # LynkDoc
 
